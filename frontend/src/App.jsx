@@ -1,10 +1,19 @@
+import { BrowserRouter, Route, Routes } from 'react-router-dom'
+import Home from './pages/Home'
+import Dashboard from './pages/Dashboard'
+import About from './pages/About'
+import Login from './pages/Login'
+
 function App() {
   return (
-    <div className="min-h-screen bg-slate-100 p-8">
-      <h1 className="bg-blue-600 text-white p-4 rounded-lg text-2xl font-bold">
-        BuildBridge — Tailwind is working!
-      </h1>
-    </div>
+    <BrowserRouter>
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/dashboard" element={<Dashboard />} />
+        <Route path="/about" element={<About />} />
+        <Route path="/login" element={<Login />} />
+      </Routes>
+    </BrowserRouter>
   )
 }
 
